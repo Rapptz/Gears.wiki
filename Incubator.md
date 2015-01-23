@@ -15,6 +15,8 @@ If these were ranked from worst to best then it would be as follows:
 
 >Accepted > Demo > Plausible > Pending > Unlikely > Rejected
 
+Note that nothing is permanent. Something that was originally rejected could be brought back to life somehow and something accepted could be ultimately removed as well.
+
 ### New Modules
 
 | Module    | Description | Status |
@@ -24,4 +26,6 @@ If these were ranked from worst to best then it would be as follows:
 | Sockets   | Wrapper around sockets similar to those found in python    | Pending |
 | Signals   | Something similar to Boost.Signals2 but less complicated   | Demo    |
 | Filesystem | Implementing the Filesystem TS for C++14.                 | Pending |
+| Containers | Implement certain containers.                             | Demo    |
+| Iterators  | Something similar to itertools                            | Rejected |
 
