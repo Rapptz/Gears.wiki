@@ -23,7 +23,7 @@ Note that nothing is permanent. Something that was originally rejected could be 
 |:----------|:------------|:-------|
 | Operators | Something similar to Boost.Operators except in modern C++. | Unlikely |
 | System    | Cross platform system utilities such as multiple processes | Pending |
-| Sockets   | Wrapper around sockets similar to those found in python    | Pending |
+| Sockets   | Wrapper around sockets similar to those found in python    | Demo    |
 | Signals   | Something similar to Boost.Signals2 but less complicated   | Demo    |
 | Filesystem | Implementing the Filesystem TS for C++14.                 | Pending |
 | Containers | Implement certain containers.                             | Demo    |
