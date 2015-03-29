@@ -29,3 +29,9 @@ Note that nothing is permanent. Something that was originally rejected could be 
 | Containers | Implement certain containers.                             | Demo    |
 | Iterators  | Something similar to itertools                            | Rejected |
 
+### Extensions to Old Modules
+
+| Module | Extension | Description | Status
+|:-------|:----------|:------------|:-------:
+| Math   | rational  | A rational number class that is `constexpr` | Demo
+| Math   | decimal   | An infinite precision base10 decimal class  | Pending
